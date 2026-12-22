@@ -1,0 +1,6 @@
+{
+  "name": "Classic Spa & Massage Home Service Jakarta",
+  "description": "Layanan pijat dan spa klasik panggilan ke rumah, apartemen, dan hotel di seluruh Jakarta melalui aplikasi Gettlife (classicmassage.gettlife.my.id).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
